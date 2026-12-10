@@ -108,10 +108,14 @@ You can change most of them in the game under **Options > Bindings**.
 | F5 | Save state: save to the current slot |
 | F6 / F7 | Save state: previous / next slot (10 slots) |
 | F9 | Save state: load the current slot |
-| F10 | Go back to the start of the room |
+| F10 | Load the autosave: back to where you entered the room |
 
-A save state only loads in the version of the game that made it, so keep saving to the memory card as
-well. Save states and the quick weapon swap can be turned off under **Options > Gameplay**.
+**Autosave:** the game saves by itself each time you enter a room, in a slot of its own. It never touches
+your 10 save state slots or your memory card, and each new room replaces the last autosave.
+
+A save state or autosave only loads in the version of the game that made it, so keep saving to
+the memory card as well. Save states (with the autosave) and the quick weapon swap can be turned off
+under **Options > Gameplay**.
 
 ## Languages
 
