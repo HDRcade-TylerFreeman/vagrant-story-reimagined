@@ -28,7 +28,9 @@ in the download, or ever will be.
 1. Download `vs-reimagined-<version>-windows.zip` from
    [Releases](https://github.com/HDRcade-TylerFreeman/vagrant-story-reimagined/releases/latest)
    and unzip it into a folder of its own.
-2. Start `vsr-launcher.exe`.
+2. Start `vsr-launcher.exe`. Windows may say "Windows protected your PC", because the programs
+   are not signed with a paid certificate. If you downloaded the zip from the Releases page
+   above, choose **More info**, then **Run anyway**.
 3. **Your disc:** choose your disc image, a BIN/CUE or a CHD of the USA disc (the standard
    Redump dump). The launcher checks it and unpacks the game's files into the folder.
 4. **HD textures:** accept the texture licence and download the pack (about 12 GB; an
@@ -41,8 +43,9 @@ in the download, or ever will be.
 The launcher checks for new versions when it starts and offers to install them.
 
 **Needs:** 64-bit Windows 10 or 11, a graphics card with Vulkan, and about 15 GB of disk space
-with the texture pack. Ray-tracing cards get the full lighting; on others the game picks
-lighter settings, and you can lower them further.
+with the texture pack. Ray-tracing cards get the full lighting; on others the game picks a
+lighter setting. If the game runs slowly, lower **Lighting** in the launcher first: path tracing
+is the most demanding part.
 
 ## Features
 
