@@ -17,86 +17,107 @@ Daemeous's fork: see [Credits and thanks](#credits-and-thanks).
 
 Not affiliated with or endorsed by Square Enix.
 
-**Source code release: coming later.** Follow development on YouTube:
+Created by HDRcade (Tyler Freeman). Follow development on YouTube:
 [HDRcade](https://www.youtube.com/@HDRcade)
 
-## What's different
+## Play it
 
-| | PS1 original | rood-boi and Daemeous's fork (what this builds on) | **VS Reimagined** |
-|---|---|---|---|
-| **Engine** | PlayStation | Native PC code, Vulkan, path-traced lighting, 4K, widescreen | The same, plus [the fixes below](#fixes) for crashes and bugs that show up in a full playthrough |
-| **Artwork** | Original textures | Original textures; HD packs supported | **4K reimagined texture pack**: over 2,000 textures, hand-corrected, original faces kept; stays HD through menus, targeting and spells |
-| **Scenery** | Flat | Flat | **Raised stone relief** through tessellation, with separate strength for walls, floors and props and an F11 before/after toggle *(spreading to more rooms)* |
-| **Voices** | Text only | Text only | **Full voice acting**: over 1,100 lines, plus the narration screens dubbed "Echoes of Leá Monde". **Ashley's remarks**: 143 lines on his Risk, wounds and ailments, new areas, bosses, each key and sigil he finds |
-| **Bestiary** | None | None | **A Bestiary tab**: every creature and character you meet, with its lore, stats, weaknesses and a rotating 3D model, each entry read by a narrator |
-| **Companion** | None | Merlose joins you (Two's A Riot) | **Merlose in the modern menus**: her gear, her items marked, behaviour modes (Aggressive, Balanced, Healer, No casting, or No action: she just follows and enemies leave her be) |
-| **Inventory** | Original limits | Original limits | **Three times the equipment space**; saves stay compatible with the original |
-| **Combat** | Original | Quick weapon swap | **Chain assist** toggle, **fast casting** (hold R2), and a **quick menu** (L3) for Merlose's mode, accessories, the lantern, the camera and more |
-| **Effects** | Original | Path-traced lighting | **Ashley's lantern**, a path-traced light that casts his shadow; **subtle HD effects**: a Risk aura, embers rising from braziers and hearths, dust in the light. All optional, Remaster mode only |
-| **Progress** | None | None | **Achievements** for bosses, keys and sigils, the endings and a complete Bestiary |
-| **Options** | None | Graphics and camera options | **Cheats page**: damage multiplier, Never zero, Risk, weapon growth, No wear, Workshop anywhere, Infinite HP, Pause AI, healing at Circles of Magic. Separate music, sound effect and voice volumes |
-| **Presentation** | Original | 16:9 option | **Remaster, HD or Original** presentation at a switch. **30, 60 or 120 fps** (30 for frame generation tools). Over-the-shoulder camera. Widescreen with 4:3 kept for cutscenes or menus if you like, your own title screen and intro images, room-start quick reload (F10), HD on/off toggle (F8) |
+You need your own copy of *Vagrant Story* (USA) as a disc image. No game data is included
+in the download, or ever will be.
 
-## Fixes
+1. Download `vs-reimagined-<version>-windows.zip` from
+   [Releases](https://github.com/HDRcade-TylerFreeman/vagrant-story-reimagined/releases/latest)
+   and unzip it into a folder of its own.
+2. Start `vsr-launcher.exe`.
+3. **Your disc:** choose your disc image, a BIN/CUE or a CHD of the USA disc (the standard
+   Redump dump). The launcher checks it and unpacks the game's files into the folder.
+4. **HD textures:** accept the texture licence and download the pack (about 12 GB; an
+   interrupted download carries on where it stopped).
+5. **Optional:** the voice acting, and DLSS on NVIDIA graphics cards (downloaded from NVIDIA
+   after you accept NVIDIA's licence). FSR and XeSS are included.
+6. Pick your settings, choose **Solo (Ashley only)** or **With Callo** (Merlose at your side,
+   played by the game), and press **Play**.
 
-A native port runs the game's code in ways the PlayStation never did. Some problems only
-appear many hours in, so VS Reimagined is tested by playing it through on stream, and every
-crash found gets fixed. Fixed so far:
+The launcher checks for new versions when it starts and offers to install them.
 
-**Crashes**
-- Leaving a room after one of the numbered blocks has vanished.
-- A character linked to an empty slot, a few frames after entering a room.
-- A character standing off the room's floor map.
-- An enemy chasing or facing a character that is no longer there.
-- Old text left in hidden dialogue boxes, with modern text on.
-- An enemy turning towards a character whose model is gone.
-- A sound requested before its sound bank is loaded.
+**Needs:** 64-bit Windows 10 or 11, a graphics card with Vulkan, and about 15 GB of disk space
+with the texture pack. Ray-tracing cards get the full lighting; on others the game picks
+lighter settings, and you can lower them further.
 
-**Gameplay**
-- The Giant Crab's Aqua Bubble and the Wyvern's Fire Breath had no animation and did no
-  damage. Likely fixed other enemies as well.
-- With Merlose in the party, a Ghost could take on her body instead of its own.
-- Late in a playthrough, potions and grimoires in the modern Items menu could stick on
-  "Loading..." and could not be used.
+## Features
 
-**Graphics**
-- Ghosts' inner bodies drawn in the right order and opacity, as on the PlayStation.
-- HD textures no longer drop back to the originals in menus, while targeting or during spells.
-- Broken images in HD texture packs are skipped instead of drawn (the burning manor's
-  colours).
-- The idle demo's narration screens left the game showing through at the sides in widescreen.
-- A cutscene camera standing against a door (Hardin at the burning manor) showed nothing but
-  the door; it now frames him as the PlayStation did.
+**The look**
+- **Three presentations**, switched while you play: *Original*, as the PlayStation showed it;
+  *HD*, the original art at your full resolution; and *Remaster*, with everything below.
+- **New 4K artwork:** over 2,000 textures, made with AI tools on the structure of the
+  originals, then chosen and corrected by hand. Characters keep their original painted faces.
+- **Raised relief:** cobbles, walls and props with real shape, each with its own strength.
+- **Real lighting:** ray-traced shadows and path-traced light on capable graphics cards,
+  including the lantern at Ashley's hip.
+- **Subtle effects:** embers, haze, rain ripples, dust in the light, a Risk aura and glowing
+  enchanted weapons. Each can be turned off.
+- Widescreen or 4:3, 30, 60 or 120 fps, HDR output, and a classic or over-the-shoulder camera.
 
-**Menus**
-- The modern Data screen said "No room on the card" for every slot, so you couldn't save from it.
+**The voices**
+- **Full voice acting:** over 1,100 lines, plus the narration screens.
+- **Ashley's remarks:** 143 lines on his wounds, Risk, new places, bosses, keys and more.
+- **A voiced Bestiary:** lore, stats, weaknesses and a rotating 3D model for the creatures and
+  characters you meet, read by a narrator.
 
-More are being worked on.
+**The adventure**
+- **Merlose as a companion:** her own equipment, and behaviours you can change at any time,
+  from Aggressive to Healer to simply following.
+- **Modern menus**, a minimap and a quick menu. The original menus are one setting away.
+- **Three times the equipment space**, with saves that stay compatible with the original.
+- **Fast travel** between Circles of Magic, quick weapon swap, chain assist and fast casting.
+- **Achievements** for bosses, keys and sigils, the endings and a complete Bestiary.
+- **Outfits** for Ashley and Merlose, and a **Cheats page** for playing your own way.
 
-## Coming next
-- A launcher: pick your disc image, choose settings and packs, play.
-- Raised relief across more of Leá Monde.
-- The source code release.
+See them side by side on the
+[comparison site](https://hdrcade-tylerfreeman.github.io/vagrant-story-reimagined-site/).
 
-## What it is not
-No game data is included or will be. You will need your own copy of the game.
+## Languages
+
+The game is in English, with these translations to choose in the launcher:
+- **Spanish:** a machine translation, so expect some mistakes.
+- **Portuguese (Brazil):** the fan translation by
+  [andremaajin](https://www.romhacking.net/translations/7776/), included with his permission;
+  VS Reimagined's own menus are machine translated.
+- **Your own patch:** the launcher can turn a fan translation patch (PPF or xdelta) for the USA
+  disc into a language for the game, such as the
+  [Italian one](https://romhack.ing/database/content/entry/-9Nv5JQBNs8FWu0CrXY2/vagrant-story-italian-translation)
+  by SadNES cITy Translations.
+
+The voices are in English. The launcher itself is in English, Spanish, Portuguese (Brazil) and
+Italian.
+
+## Source code
+
+Coming later.
 
 ## Licences
-- **Code:** CC0, like the projects it builds on. The bundled third-party libraries
-  (SDL 3, Dear ImGui and others) keep their own licences.
-- **Voice recordings** (`voice/`): © 2026 HDRcade, all rights reserved. You may use them,
-  unmodified, with VS Reimagined, including in your videos and streams of it. Any other use,
-  redistribution, modification or voice training needs written permission. See
-  `voice/LICENSE.txt`. The words spoken are from *Vagrant Story* © Square Enix; the licence
-  covers only the recordings.
-- **Texture and relief pack** (separate download): the reworked 4K textures, normal and
-  material maps, masks, height fields and tessellation profiles. © 2026 HDRcade, all rights
-  reserved. You may use it, unmodified, with VS Reimagined, including in your videos and
-  streams of it.
-  Use with other ports or emulators, redistribution, modification or AI training needs
-  written permission. See `LICENSE.txt` in `vagrant-story-reimagined-textures` and in every pack
-  download. The original artwork is © Square Enix; the licence covers only the work added
-  for VS Reimagined.
+
+VS Reimagined is free to play, and you are welcome to show it in videos and streams,
+monetised or not. Its parts have different licences; this is a summary, and the linked
+licences are what counts.
+
+| Part | Licence | You may | You may not |
+|---|---|---|---|
+| **Code** | [PolyForm Noncommercial 1.0.0](LICENSE) | Use, change and share it for any noncommercial purpose, keeping the licence and its notice | Sell it or builds of it, or charge for access to them |
+| **Textures and relief** | [Texture licence](pc/releases/TEXTURE_LICENSE.md), © 2026 HDRcade, all rights reserved | Use them, unmodified, with VS Reimagined | Use them with other ports, emulators or mods, share, change or sell them, or train AI on them, without written permission |
+| **Voice recordings** | [Voice licence](pc/releases/VOICE_LICENSE.md), © 2026 HDRcade, all rights reserved | Use them, unmodified, with VS Reimagined | Use them in other projects, share, change or sell them, or train or clone voices with them, without written permission |
+| **Translation packs** | [Translation licence](https://huggingface.co/datasets/tylerfreeman87/VSReimaginedTranslations/blob/main/LICENSE.md), © their authors | Use them, unmodified, with VS Reimagined | Extract their text, or use, share or sell them elsewhere, without written permission |
+
+- **Credit:** when you show the textures or voices publicly, please credit "HD textures by
+  HDRcade (VS Reimagined)" and "Voice recordings by HDRcade (VS Reimagined)", for example in
+  the video description.
+- **Official downloads:** the textures, voices and translations come only through the launcher
+  and the links in this repository. Copies offered anywhere else are unauthorised.
+- **The projects it builds on:** rood-reverse, rood-boi and Daemeous's fork were released under
+  CC0, and their code stays CC0 in those projects. Third-party libraries keep their own
+  licences: see [THIRD_PARTY.md](THIRD_PARTY.md).
+- ***Vagrant Story***, its original artwork and its script are © Square Enix. These licences
+  cover only the work added for VS Reimagined.
 
 ## Support
 VS Reimagined is and will stay free. If you'd like to support my work:
@@ -116,10 +137,10 @@ VS Reimagined stands on some remarkable work. Please check out and support these
   include:
   - rendering from native meshes on Vulkan, with ray-traced shadows and path-traced lighting;
   - a live lighting editor;
-  - the modern menus, widescreen and much more.
+  - the modern menu framework, widescreen and much more.
 - **[Daemeous's rood-boi fork](https://github.com/Daemeous/rood-boi)** by
   [Daemeous](https://github.com/Daemeous): Two's A Riot, which brings Merlose along as your
-  companion, plus HD texture pack support and ready-made player builds.
+  companion.
 - **[eremtsov's Vagrant Story QoL mod](https://github.com/eremtsov/rood-reverse)**: the quick
   weapon swap.
 - **[Andrew Kuhar](https://andrewkuhar.com)**'s
