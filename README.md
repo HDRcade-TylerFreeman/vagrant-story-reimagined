@@ -79,6 +79,40 @@ is the most demanding part.
 See them side by side on the
 [comparison site](https://hdrcade-tylerfreeman.github.io/vagrant-story-reimagined-site/).
 
+## Controls
+
+A controller is recommended. Button names are the PlayStation's, with Xbox names in brackets.
+You can change most of them in the game under **Options > Bindings**.
+
+| Controller | Keyboard | What it does |
+|---|---|---|
+| D-pad or left stick | Arrow keys | Move |
+| Circle (B) | Z | Confirm, attack |
+| Cross (A) | X | Cancel |
+| Square (X) | A | Square |
+| Triangle (Y) | S | Menu |
+| L1 / R1 (LB / RB) | Q / W | L1 / R1 |
+| L2 / R2 (LT / RT) | 1 / 2 | L2 / R2 |
+| Start / Select | Enter / Tab | Start / Select |
+| **L3** (press the left stick) | **E** | **Quick menu:** a wheel for the presentation, camera, lantern, Merlose's behaviour, chain assist and more |
+| **Hold L2 + R2** (LT + RT) | **1 + 2** | **Quick weapon swap:** keep holding, then press a face button or D-pad direction to equip one of 8 weapons. Press Select while holding to store the weapon you have equipped. |
+
+**Function keys**
+
+| Key | What it does |
+|---|---|
+| F1 | Open or close the editor: lighting, graphics and developer tools |
+| F2 | Free camera (opens the editor) |
+| F8 | HD textures on or off, to compare |
+| F11 | Raised relief on or off, to compare |
+| F5 | Save state: save to the current slot |
+| F6 / F7 | Save state: previous / next slot (10 slots) |
+| F9 | Save state: load the current slot |
+| F10 | Go back to the start of the room |
+
+A save state only loads in the version of the game that made it, so keep saving to the memory card as
+well. Save states and the quick weapon swap can be turned off under **Options > Gameplay**.
+
 ## Languages
 
 The game is in English, with these translations to choose in the launcher:
